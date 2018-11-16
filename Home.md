@@ -1,7 +1,7 @@
 Welcome to the GSP_Tools wiki!
 # GSP_Tools
 
-### The National Human Genome Research Institute (NHGRI) Genome Sequencing Program (GSP; http://gsp-hg.rutgers.edu/) uses genome sequencing to identify genes and genomic variants underlying human inherited disease across its full spectrum, including rare diseases likely to be due to rare variants with strong effects (Mendelian), and common genetically complex diseases that are caused by many variants. Novel methods, tools, and knowledge gained through the GSP will be rapidly shared to enhance the ability of the community to pursue other human inherited diseases.
+#### The National Human Genome Research Institute (NHGRI) Genome Sequencing Program (GSP; http://gsp-hg.rutgers.edu/) uses genome sequencing to identify genes and genomic variants underlying human inherited disease across its full spectrum, including rare diseases likely to be due to rare variants with strong effects (Mendelian), and common genetically complex diseases that are caused by many variants. Novel methods, tools, and knowledge gained through the GSP will be rapidly shared to enhance the ability of the community to pursue other human inherited diseases.
 
 ### This github respository serves as a collection of tools developed by GSP Centers. 
 
