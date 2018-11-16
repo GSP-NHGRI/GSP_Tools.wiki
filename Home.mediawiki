@@ -1,0 +1,18 @@
+Welcome to the GSP_Tools wiki!
+
+The National Human Genome Research Institute (NHGRI) Genome Sequencing Program (GSP; http://gsp-hg.rutgers.edu/) uses genome sequencing to identify genes and genomic variants underlying human inherited disease across its full spectrum, including rare diseases likely to be due to rare variants with strong effects (Mendelian), and common genetically complex diseases that are caused by many variants. Novel methods, tools, and knowledge gained through the GSP will be rapidly shared to enhance the ability of the community to pursue other human inherited diseases.
+
+This github respository serves as an aggregator of tools developed by GSP Centers. 
+
+*Centers for Common Disease Genomics (CCDG)    http://github.com/CCDG
+**Pipeline Standardization    https://github.com/CCDG/Pipeline-Standardization
+<br />
+
+*Harvard Analysis Center    https://github.com/GSPAC  
+** GMMAT -Generalized linear Mixed Model Association Tests     https://github.com/GSPAC/GMMAT
+<br />
+* Mt. Sinai/Stanford/UCSF Analysis Center
+** RGWAS - RGWAS infers subtypes with MFMR and then tests covariates downstream for heterogeneity across subtypes.https://github.com/andywdahl/rgwas
+** pc-confounding - Simulation code for Dahl et al 2017.  https://github.com/andywdahl/pc-confounding
+ 
+
