@@ -9,7 +9,8 @@ This github respository serves as an aggregator of tools developed by GSP Center
 <br />
 
 *Harvard Analysis Center    https://github.com/GSPAC  
-** GMMAT -Generalized linear Mixed Model Association Tests     https://github.com/GSPAC/GMMAT
+** GMMAT - Generalized linear Mixed Model Association Tests     https://github.com/GSPAC/GMMAT
+** JLIM - Joint Likelihood Mapping (JLIM).  https://github.com/cotsapaslab/jlim
 <br />
 * Mt. Sinai/Stanford/UCSF Analysis Center
 ** RGWAS - RGWAS infers subtypes with MFMR and then tests covariates downstream for heterogeneity across subtypes.https://github.com/andywdahl/rgwas
