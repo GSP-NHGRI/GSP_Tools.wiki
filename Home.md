@@ -4,8 +4,8 @@ Welcome to the GSP_Tools wiki!
 
 ### This github respository serves as a collection of tools developed by GSP Centers. 
 
-- Centers for Common Disease Genomics (CCDG): [http://github.com/CCDG](http://github.com/CCDG)
-- GSP Analysis Centers (GSPAC)
-* * https://github.com/GSPAC  (Harvard GSPAC)
+*Centers for Common Disease Genomics (CCDG): [http://github.com/CCDG](http://github.com/CCDG)
+*GSP Analysis Centers (GSPAC)
+**https://github.com/GSPAC  (Harvard GSPAC)
 * * 
  
